@@ -1,0 +1,27 @@
+{
+  "PSL": {
+    "archive": 357,
+    "retained": 337,
+    "sha256": "59222dd5bec34d7a1d4510f49bbfad3a98bed21582865afe061c91defeeabef0"
+  },
+  "IPL": {
+    "archive": 1243,
+    "retained": 1178,
+    "sha256": "46ff2f5e41147510a55502e52ea8761b216a319974cad907d6ff2d8c2d4be495"
+  },
+  "ODI": {
+    "archive": 2641,
+    "retained": 2123,
+    "sha256": "002d753e229654691f416375e1164325fb0567ae83df3edc5fc0af60d713cc9b"
+  },
+  "T20I": {
+    "archive": 3672,
+    "retained": 3275,
+    "sha256": "badcea94c83f7d6731d21796e570dfcfc29144b172f22fde4fc01b3f31f1b7f7"
+  },
+  "BBL": {
+    "archive": 662,
+    "retained": 604,
+    "sha256": "595c49d0ef42ac9a1f13379487a5a2f17f5f30500f69ade5c586d092daeac5c3"
+  }
+}

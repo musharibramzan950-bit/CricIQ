@@ -1,0 +1,740 @@
+{
+  "7dc35884": {
+    "name": "Shakib Al Hasan",
+    "full": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All Rounder"
+  },
+  "14f96089": {
+    "name": "A Zampa",
+    "full": "Adam Zampa",
+    "country": "Australia",
+    "role": "Bowler"
+  },
+  "acee4cc4": {
+    "name": "Imran Tahir",
+    "full": "Imran Tahir",
+    "country": "South Africa",
+    "role": "Bowler"
+  },
+  "6834d1f2": {
+    "name": "B Stanlake",
+    "full": "Billy Stanlake",
+    "country": "Australia",
+    "role": "Bowler"
+  },
+  "193ef196": {
+    "name": "Sharjeel Khan",
+    "full": "Sharjeel Khan",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "3029e282": {
+    "name": "Umar Amin",
+    "full": "Umar Amin",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "a8e3170f": {
+    "name": "Mohammad Irfan",
+    "full": "Mohammad Irfan",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "1c790f4f": {
+    "name": "Rumman Raees",
+    "full": "Rumman Raees",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "62af8546": {
+    "name": "Mohammad Nabi",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "2f26ac1a": {
+    "name": "Mohammad Rizwan",
+    "full": "Mohammad Rizwan",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "9fd3a210": {
+    "name": "Zafar Gohar",
+    "full": "Zafar Gohar",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "9cb8d7a6": {
+    "name": "Imad Wasim",
+    "full": "Imad Wasim",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "29e253dd": {
+    "name": "Iftikhar Ahmed",
+    "full": "Iftikhar Ahmed",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "e174dadd": {
+    "name": "Mohammad Amir",
+    "full": "Mohammad Amir",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "fd2bf2a0": {
+    "name": "Umar Akmal",
+    "full": "Umar Akmal",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "6dd8b88c": {
+    "name": "Usama Mir",
+    "full": "Usama Mir",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "210b05cb": {
+    "name": "Ehsan Adil",
+    "full": "Ehsan Adil",
+    "country": "United States of America",
+    "role": "Bowler"
+  },
+  "35f4cf7e": {
+    "name": "Kamran Ghulam",
+    "full": "Kamran Ghulam",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "a94e08ea": {
+    "name": "Mushfiqur Rahim",
+    "full": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper Batter"
+  },
+  "cb1a782a": {
+    "name": "Mir Hamza",
+    "full": "Mir Hamza",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "7662cf7a": {
+    "name": "Bilawal Bhatti",
+    "full": "Bilawal Bhatti",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "907d6e58": {
+    "name": "Aamer Yamin",
+    "full": "Aamer Yamin",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "195fb6db": {
+    "name": "Imran Khan (1)",
+    "full": "Imran Khan",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "af2c687b": {
+    "name": "C Munro",
+    "full": "Colin Munro",
+    "country": "New Zealand",
+    "role": "Batter"
+  },
+  "a03bba42": {
+    "name": "T Shamsi",
+    "full": "Tabraiz Shamsi",
+    "country": "South Africa",
+    "role": "Bowler"
+  },
+  "486065b3": {
+    "name": "Hassan Khan",
+    "full": "Hassan Khan",
+    "country": "United States of America",
+    "role": "All Rounder"
+  },
+  "1777c020": {
+    "name": "Fakhar Zaman",
+    "full": "Fakhar Zaman",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "3fbb43a9": {
+    "name": "Saad Nasim",
+    "full": "Saad Nasim",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "c6a1b1bb": {
+    "name": "Amad Butt",
+    "full": "Amad Butt",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "bb4b445b": {
+    "name": "Hussain Talat",
+    "full": "Hussain Talat",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "bd4ea627": {
+    "name": "Faheem Ashraf",
+    "full": "Faheem Ashraf",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "1aba45cd": {
+    "name": "Sahibzada Farhan",
+    "full": "Sahibzada Farhan",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "0ebfb1ad": {
+    "name": "E Lewis",
+    "full": "Evin Lewis",
+    "country": "West Indies",
+    "role": "Batter"
+  },
+  "7d92277a": {
+    "name": "Mujeeb Ur Rahman",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "bc2d4f2e": {
+    "name": "W Sutherland",
+    "full": "William Sutherland",
+    "country": "Australia",
+    "role": "All Rounder"
+  },
+  "6843a783": {
+    "name": "Shan Masood",
+    "full": "Shan Masood",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "09a9d073": {
+    "name": "J Charles",
+    "full": "Johnson Charles",
+    "country": "West Indies",
+    "role": "Wicketkeeper Batter"
+  },
+  "24bb1c2f": {
+    "name": "Haris Rauf",
+    "full": "Haris Rauf",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "40c041ea": {
+    "name": "Imam-ul-Haq",
+    "full": "Imam-ul-Haq",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "a4799701": {
+    "name": "Danish Aziz",
+    "full": "Danish Aziz",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "8596fe80": {
+    "name": "Mohammad Hasnain",
+    "full": "Mohammad Hasnain",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "a089f93f": {
+    "name": "Mohammad Abbas",
+    "full": "Mohammad Abbas",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "4cbf2e06": {
+    "name": "Saad Ali",
+    "full": "Saad Ali",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "c6097d68": {
+    "name": "O Thomas",
+    "full": "Oshane Thomas",
+    "country": "West Indies",
+    "role": "Batter"
+  },
+  "eaa76d3c": {
+    "name": "C Green",
+    "full": "Chris Green",
+    "country": "Australia",
+    "role": "Bowler"
+  },
+  "ed031922": {
+    "name": "Arshad Iqbal",
+    "full": "Arshad Iqbal",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "72f03be4": {
+    "name": "Mohammad Amir Khan",
+    "full": "Mohammad Amir Khan",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "9c9af282": {
+    "name": "Naseem Shah",
+    "full": "Naseem Shah",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "b0eaaac6": {
+    "name": "Ali Khan",
+    "full": "Ali Khan",
+    "country": "United States of America",
+    "role": "Bowler"
+  },
+  "0f6db197": {
+    "name": "S Mahmood",
+    "full": "Saqib Mahmood",
+    "country": "England",
+    "role": "Bowler"
+  },
+  "4b685e2d": {
+    "name": "DW Lawrence",
+    "country": "England",
+    "role": ""
+  },
+  "52c952d9": {
+    "name": "T Sangha",
+    "full": "Tanveer Sangha",
+    "country": "Australia",
+    "role": "Bowler"
+  },
+  "2eca67f5": {
+    "name": "JM Clarke",
+    "country": "England",
+    "role": ""
+  },
+  "9b6e1b3f": {
+    "name": "J Fraser-McGurk",
+    "full": "Jake Fraser-McGurk",
+    "country": "Australia",
+    "role": "Batter"
+  },
+  "efc04be7": {
+    "name": "Noor Ahmad",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "bafb9238": {
+    "name": "Usman Khan",
+    "full": "Usman Khan",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "0bacade8": {
+    "name": "Rahmanullah Gurbaz",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "b6359668": {
+    "name": "Qasim Akram",
+    "full": "Qasim Akram",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "27c5715d": {
+    "name": "Khurram Shahzad",
+    "full": "Khurram Shahzad",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "449f4e3c": {
+    "name": "B Muzarabani",
+    "full": "Blessing Muzarabani",
+    "country": "Zimbabwe",
+    "role": "Bowler"
+  },
+  "9739e85c": {
+    "name": "Muhammad Akhlaq",
+    "full": "Muhammad Akhlaq",
+    "country": "Pakistan",
+    "role": "Wicketkeeper Batter"
+  },
+  "f0e293b0": {
+    "name": "Zahoor Khan",
+    "full": "Zahoor Khan",
+    "country": "United Arab Emirates",
+    "role": "Bowler"
+  },
+  "c290033d": {
+    "name": "Ihsanullah",
+    "full": "Ihsanullah",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "28392e11": {
+    "name": "Zaman Khan",
+    "full": "Zaman Khan",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "7264b765": {
+    "name": "Mubasir Khan",
+    "full": "Mubasir Khan",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "ed6894af": {
+    "name": "D Foxcroft",
+    "full": "Dean Foxcroft",
+    "country": "New Zealand",
+    "role": "All Rounder"
+  },
+  "ff3f6fc1": {
+    "name": "Mohammad Haris",
+    "full": "Mohammad Haris",
+    "country": "Pakistan",
+    "role": "Wicketkeeper Batter"
+  },
+  "9489623e": {
+    "name": "Asif Afridi",
+    "full": "Asif Afridi",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "0e9b0f64": {
+    "name": "Ali Majid",
+    "full": "Ali Majid",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "11614d87": {
+    "name": "D Pretorius",
+    "full": "Dwaine Pretorius",
+    "country": "South Africa",
+    "role": "All Rounder"
+  },
+  "e9c7f0d0": {
+    "name": "Fazalhaq Farooqi",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "c0c411cb": {
+    "name": "Naveen-ul-Haq",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "1daf3f74": {
+    "name": "Khurram Shahzad",
+    "full": "Khurram Shahzad",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "774e65b3": {
+    "name": "Aimal Khan",
+    "full": "Aimal Khan",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "431f8af4": {
+    "name": "Tayyab Tahir",
+    "full": "Tayyab Tahir",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "5691931a": {
+    "name": "Haseebullah Khan",
+    "full": "Haseebullah Khan",
+    "country": "Pakistan",
+    "role": "Wicketkeeper Batter"
+  },
+  "8f6dd463": {
+    "name": "Azmatullah Omarzai",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "9061a703": {
+    "name": "J Little",
+    "full": "Joshua Little",
+    "country": "Ireland",
+    "role": "Bowler"
+  },
+  "57590dbb": {
+    "name": "PI Walter",
+    "country": "England",
+    "role": ""
+  },
+  "3979b5e0": {
+    "name": "L Tucker",
+    "full": "Lorcan Tucker",
+    "country": "Ireland",
+    "role": "Wicketkeeper Batter"
+  },
+  "22d73540": {
+    "name": "Jahandad Khan",
+    "full": "Jahandad Khan",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "cc535250": {
+    "name": "Ubaid Shah",
+    "full": "Ubaid Shah",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "d07c1b2f": {
+    "name": "Saud Shakeel",
+    "full": "Saud Shakeel",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "68d11420": {
+    "name": "Mohammad Zeeshan",
+    "full": "Mohammad Zeeshan",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "a86a37ab": {
+    "name": "Mohammad Ali",
+    "full": "Mohammad Ali",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "3b8679bf": {
+    "name": "Hunain Shah",
+    "full": "Hunain Shah",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "6bb9e53b": {
+    "name": "Arif Yaqoob",
+    "full": "Arif Yaqoob",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "8d42cee6": {
+    "name": "Aftab Ibrahim",
+    "full": "Aftab Ibrahim",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "3050a1fe": {
+    "name": "Sajjad Ali",
+    "full": "Sajjad Ali",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "14661bf3": {
+    "name": "Faisal Akram",
+    "full": "Faisal Akram",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "373838de": {
+    "name": "Mehran Mumtaz",
+    "full": "Mehran Mumtaz",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "f2e8b37c": {
+    "name": "Arafat Minhas",
+    "full": "Arafat Minhas",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "97290faf": {
+    "name": "S Joseph",
+    "full": "Shamar Joseph",
+    "country": "West Indies",
+    "role": "Bowler"
+  },
+  "9f77963a": {
+    "name": "Gulbadin Naib",
+    "country": "Afghanistan",
+    "role": ""
+  },
+  "b34e4b15": {
+    "name": "L Shaw",
+    "full": "Lachlan Shaw",
+    "country": "Australia",
+    "role": "Wicketkeeper Batter"
+  },
+  "f59b2121": {
+    "name": "Muhammad Shahzad",
+    "full": "Muhammad Shahzad",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "8d964ae6": {
+    "name": "Shahid Aziz",
+    "full": "Shahid Aziz",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "b3034790": {
+    "name": "Fawad Ali",
+    "full": "Fawad Ali",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "5935d694": {
+    "name": "Rishad Hossain",
+    "full": "Rishad Hossain",
+    "country": "Bangladesh",
+    "role": "Bowler"
+  },
+  "0b2f7328": {
+    "name": "Muhammad Riazullah",
+    "full": "Muhammad Riazullah",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "a81abb8c": {
+    "name": "Mohammad Azab",
+    "full": "Mohammad Azab",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "478a63e7": {
+    "name": "C Campher",
+    "full": "Curtis Campher",
+    "country": "Ireland",
+    "role": "All Rounder"
+  },
+  "f4426e58": {
+    "name": "Jahanzaib Sultan",
+    "full": "Jahanzaib Sultan",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "de7d833e": {
+    "name": "D Madushanka",
+    "full": "Dilshan Madushanka",
+    "country": "Sri Lanka",
+    "role": "Bowler"
+  },
+  "489aaf0a": {
+    "name": "Parvez Hossain Emon",
+    "full": "Parvez Hossain Emon",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper Batter"
+  },
+  "2e5a9e70": {
+    "name": "Rizwan Mehmood",
+    "full": "Rizwan Mehmood",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "88fece92": {
+    "name": "Abdullah Fazal",
+    "full": "Abdullah Fazal",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "2d4dc51e": {
+    "name": "Farhan Yousaf",
+    "full": "Farhan Yousaf",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "bb34fd31": {
+    "name": "Shoriful Islam",
+    "full": "Shoriful Islam",
+    "country": "Bangladesh",
+    "role": "Bowler"
+  },
+  "62fd0c5e": {
+    "name": "Sameer Minhas",
+    "full": "Sameer Minhas",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "a90fd86c": {
+    "name": "Shehzad Gul",
+    "full": "Shehzad Gul",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "17ea3bee": {
+    "name": "Momin Qamar",
+    "full": "Momin Qamar",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "23393635": {
+    "name": "D Forrester",
+    "full": "Dian Forrester",
+    "country": "South Africa",
+    "role": "All Rounder"
+  },
+  "9ff6a1ba": {
+    "name": "Jalat Khan",
+    "full": "Jalat Khan",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "4f77a235": {
+    "name": "Mohammad Faiq",
+    "full": "Mohammad Faiq",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "cd5be077": {
+    "name": "Mohammad Hamza",
+    "full": "Mohammad Hamza",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "e93f608d": {
+    "name": "Kashif Bhatti",
+    "full": "Kashif Bhatti",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "0ad1b607": {
+    "name": "Khalil Ahmed",
+    "full": "Khalil Ahmed",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "0d39a026": {
+    "name": "Asif Mehmood",
+    "full": "Asif Mehmood",
+    "country": "Pakistan",
+    "role": "All Rounder"
+  },
+  "3cbef804": {
+    "name": "Mohammad Basit",
+    "full": "Mohammad Basit",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "8a8d0649": {
+    "name": "Saqib Khan",
+    "full": "Saqib Khan",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "a227a3c7": {
+    "name": "Shahzaib Khan",
+    "full": "Shahzaib Khan",
+    "country": "Pakistan",
+    "role": "Batter"
+  },
+  "91b35a29": {
+    "name": "Razaullah",
+    "full": "Razaullah",
+    "country": "Pakistan",
+    "role": "Bowler"
+  },
+  "93f25f4f": {
+    "name": "BR Hampton",
+    "country": "New Zealand",
+    "role": ""
+  },
+  "c722b382": {
+    "name": "Mohsin Riaz",
+    "full": "Mohsin Riaz",
+    "country": "Pakistan",
+    "role": "Batter"
+  }
+}
